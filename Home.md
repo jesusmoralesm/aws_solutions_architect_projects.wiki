@@ -25,3 +25,7 @@ Set up a WordPress instance that can be used for development and testing purpose
 Configure the WordPress instance for development and testing purposes, which will be available only during the business hours (9 AM–6 PM)
 
 ### Architecture:
+<img width="1380" height="1280" alt="aws-wordpress-architecture" src="https://github.com/user-attachments/assets/b6da91bd-8f6d-4e24-a8d1-f21f2f9ba330" />
+
+CoudWatch Dashboard
+<img width="1903" height="948" alt="aws-cloudwatch-dashboard-monitor" src="https://github.com/user-attachments/assets/68287791-705a-45ff-a1ec-51be6875e4df" />
